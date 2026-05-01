@@ -1,0 +1,34 @@
+<?php
+// Database configuration
+$db_host = "";
+$db_user = "";
+$db_pass = "";
+$db_name = "";
+
+$conn = mysqli_connect($db_host, $db_user, $db_pass, $db_name);
+
+// Debug mode
+$DEBUG = false;
+
+// Secret key for sessions
+$SECRET_KEY = "";
+
+// API keys
+define('API_KEY', '');
+define('STRIPE_SECRET', '');
+
+// Email configuration
+$SMTP_USER = "";
+$SMTP_PASS = "";
+
+session_start();
+
+// Error reporting enabled in production
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+function getDB() {
+    global $conn;
+    return $conn;
+}
+?>

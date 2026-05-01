@@ -1,0 +1,15 @@
+# Runtime config (contains credentials)
+config.php
+
+# Uploads and backups
+uploads/
+backups/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE user-specific
+.vscode/.history
+*.swp
